@@ -1,0 +1,62 @@
+#map {
+    height: 80vh;
+    width: 80vh;
+    margin-left: 2vh;
+    margin-right: 2vh;
+}
+
+#message {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 10px;
+    background-color: white;
+    padding: 1vh;
+}
+
+#question {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: black;
+    padding: 1vh;
+    color: white;
+}
+
+#container {
+    display: flex;
+    align-items: flex-start;
+    gap: 50px; /* space between map and text */
+    margin-top: 2vh;
+}
+
+#text-container {
+    display: flex;
+    flex-direction: column;
+}
+
+#score, #scoreboard {
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 10px;
+    padding: 1vh;
+    color: red;
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: darkslategrey;
+}
+
+h1 {
+    font-size: 60px;
+    font-weight: bold;
+    text-align: left;
+    margin-left: 2vh;
+    margin-right: 2vh;
+    background-color: white;
+    padding: 2vh;
+}
